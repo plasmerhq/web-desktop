@@ -30,6 +30,7 @@ Thumbs.db
 android/app/build/
 ios/build/
 target/
+src-tauri/gen/schemas/
 
 # local ops
 backups/
