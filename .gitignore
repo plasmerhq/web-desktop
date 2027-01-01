@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# env / secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# builds / caches
+dist/
+build/
+out/
+.turbo/
+.next/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# platform
+.DS_Store
+Thumbs.db
+
+# mobile / desktop
+.expo/
+android/app/build/
+ios/build/
+target/
+
+# local ops
+backups/
